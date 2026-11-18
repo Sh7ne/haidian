@@ -1476,6 +1476,38 @@ noscript .no-js-note {
   }
 }
 
+.trip-audit {
+  margin: 2rem 0 1rem;
+  border-top: 2px solid var(--ink);
+  padding-top: 1rem;
+  max-width: 56rem;
+}
+.trip-audit h3 { font-size: 1.4rem; margin: 0; }
+.trip-audit a { color: var(--cobalt); }
+.trip-audit table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.trip-audit th, .trip-audit td {
+  text-align: left;
+  vertical-align: middle;
+  overflow-wrap: anywhere;
+  padding: .5rem .3rem;
+  border-bottom: 1px solid var(--line);
+}
+.trip-audit th:first-child { width: 46%; }
+.trip-audit input[type="text"] {
+  width: 100%;
+  max-width: 8rem;
+  border: 1px solid var(--muted);
+  border-radius: 3px;
+  padding: .35rem .5rem;
+  background: var(--white);
+  color: var(--ink);
+}
+.trip-audit tfoot, .trip-change { font-variant-numeric: tabular-nums; }
+.trip-audit .trip-match { display: block; margin-top: 1rem; }
+.trip-audit .trip-change { padding: .75rem; background: var(--moss-soft); }
+.trip-change strong { display: block; }
+.trip-audit summary { cursor: pointer; color: var(--cobalt); }
+
 @media print {
   .appbar,
   .weight-panel,

@@ -472,5 +472,56 @@
     drawCanvas();
   }
 
+  const tripAudit = document.getElementById("trip-audit");
+  const tripCopy = lang === "en" ? {
+    pending: "Awaiting counts", invalid: "Use non-negative whole numbers.",
+    mismatch: "Check the departure total against all four outcomes.",
+    empty: "No registered departures", wait: "Awaiting comparable counts",
+    match: "Confirm matching conditions above.", unit: "percentage points"
+  } : {
+    pending: "待填齐", invalid: "请填写非负整数",
+    mismatch: "四类结果合计须与已登记出发数相符",
+    empty: "无登记出发", wait: "待两期均有有效结果",
+    match: "请先核实两期走查条件是否可比", unit: "个百分点"
+  };
+  const tripFormat = new Intl.NumberFormat(lang, { maximumFractionDigits: 2 });
+
+  function tripRate(phase) {
+    const inputs = Array.from(tripAudit.querySelectorAll('[data-trip-phase="' + phase + '"]'));
+    const values = inputs.map(input => input.value.trim());
+    const counts = values.map(Number);
+    const cell = document.getElementById("trip-" + phase + "-rate");
+    const invalid = values.some((value, i) => value && (!/^\d+$/.test(value) || !Number.isSafeInteger(counts[i])));
+    const [total, independent, assisted, returned, lost] = counts;
+    if (invalid) cell.textContent = tripCopy.invalid;
+    else if (values.includes("")) cell.textContent = tripCopy.pending;
+    else if (independent + assisted + returned + lost !== total) cell.textContent = tripCopy.mismatch;
+    else if (!total) cell.textContent = tripCopy.empty;
+    else {
+      const low = independent / total * 100;
+      const high = (independent + lost) / total * 100;
+      cell.textContent = tripFormat.format(low) + "%" + (lost ? " – " + tripFormat.format(high) + "%" : "");
+      return { low, high };
+    }
+    return null;
+  }
+
+  function updateTripAudit() {
+    const baseline = tripRate("baseline");
+    const pilot = tripRate("pilot");
+    const change = document.getElementById("trip-change");
+    if (!baseline || !pilot) change.textContent = tripCopy.wait;
+    else if (!document.getElementById("trip-match").checked) change.textContent = tripCopy.match;
+    else {
+      const low = tripFormat.format(pilot.low - baseline.high);
+      const high = tripFormat.format(pilot.high - baseline.low);
+      change.textContent = (low === high ? low : low + " … " + high) + " " + tripCopy.unit;
+    }
+  }
+  if (tripAudit) {
+    tripAudit.addEventListener("input", updateTripAudit);
+    updateTripAudit();
+  }
+
   updateSensitivity();
 })();

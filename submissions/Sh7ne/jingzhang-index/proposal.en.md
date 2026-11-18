@@ -9,7 +9,7 @@ license: "COMMUNITY-DISPLAY-ONLY"
 summary: "Using Jing-Zhang heritage and the completed park as a baseline, this proposal organizes a renewal mechanism that can be traced, compared, and revised. AI supports problem identification, option generation, and post-evaluation; professional institutions and the public make the trade-offs, and pilots can be stopped under stated rules."
 tracks: ["civic-agent-governance", "ai-traffic-walkability", "jingzhang-heritage-narrative"]
 scenarios: ["ai-traffic-walkability", "enterprise-service-copilot", "public-safety-operations-review"]
-iteration: "v3.0"
+iteration: "v3.1"
 ---
 
 # Jing-Zhang City Version
@@ -108,6 +108,16 @@ The prototypes have explicit spatial differences. **A Operations First** compare
 The model uses only declared directional priors across four objectives: complete accessibility, public value, reversibility and stoppability, and whole-life affordability. Sliders change visible weights; they never override a hard gate. A professionally confirmed working extent, a continuous accessibility audit, station exits and construction status, disaggregated wait and conflict baselines, ownership, rail and utility conditions, and whole-life cost and maintenance responsibility are all missing. Therefore the status must remain **NO DECISION** regardless of which prototype has the highest provisional interval. AI's first valid output is not a recommended bridge or plaza, but the next evidence-acquisition list.
 
 The performance contract turns principles into operational gates. It records complete accessible journeys for representative users, crossing wait and conflict exposure, availability of accessible and staffed service, and maintenance labor and whole-life cost. Each item states its unit, affected groups, sampling method, desired direction, harm threshold, and accountable actor. The pilot stops or rolls back if any user's route worsens, severe conflicts increase, the analogue service route fails, maintenance lacks funding, or no accountable actor signs.
+
+### A two-way audit at Dazhongsi: who turns back?
+
+Interviews at a park entrance can tell us how long arrivals travelled, but they miss the people who turned back before crossing. If a kerb prevents the slowest group from reaching the entrance, the mean journey time among arrivals can even fall. Registration therefore starts at departure. Station staff, park managers and users select a pair of open entrances and audit both the trip to the park and the return to the station. Each sheet covers one direction, access need and observation period. The entrances, crossings and any parking or loading activity require a site visit.
+
+Assign each voluntary departure one outcome: independent completion, completion with extra help on site, turned back, or outcome unknown. A person's usual mobility aid is compatible with independent completion. Record the departure count separately and reconcile it with the sum of the four outcomes. For people who turn back, record the first barrier code and elapsed time to turning back. For arrivals, record whole-trip time. Match endpoints, direction, access need, time band, weather and construction conditions across baseline and pilot. Residents deterred from setting out can be interviewed separately; the register covers people who actually depart.
+
+Divide known independent completions by all registered departures for the lower bound. Include unknown outcomes in the numerator for the upper bound. In a **synthetic example**, four of five baseline departures finish independently and one turns back. Of five pilot departures, three finish independently, one needs extra assistance and one outcome is unknown. The rates are 80% and 60% to 80%, respectively. The pilot change ranges from −20 to 0 percentage points. These bounds capture uncertainty about missing outcomes only. Even if arrivals complete the route faster, the example gives no basis for expanding the pilot.
+
+Where people turn back at a change of direction, first test removable wayfinding (A). If people find their way but still turn back at the same kerb, measure the level change, clear width and ramp landings before assessing an at-grade connection (B). Where parking or loading coincides with a barrier, check use by time of day, pick-up needs and alternative locations before reallocating kerb space. If the pilot shifts a barrier onto the return route, walk that segment again with the affected users. The bilingual field sheet is in `drawings/field-audit.pdf`; the offline lab compares matched groups. [data:visual/assets/urban_patch_001.json#UP-001]
 
 ## Key-Area Detailed Design
 

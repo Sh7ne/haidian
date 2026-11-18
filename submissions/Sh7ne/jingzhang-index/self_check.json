@@ -10,7 +10,6 @@
       "ok": true,
       "errors": [],
       "warnings": [
-        "submissions/Sh7ne/jingzhang-index/manifest.json: published schema legacy advisory: validation_claim.data_confidence: 'mixed' is not one of ['high', 'medium', 'low', 'unknown', 'mixed_provisional_and_conceptual']; update this manifest before adopting schema 0.2.x",
         "submissions/Sh7ne/jingzhang-index/geometry/site_boundary.geojson: uses provisional boundary; do not treat it as an official redline or precise-area basis. Organizer data gaps do not block content scoring; recalculate when official geometry is supplied"
       ],
       "proposal_files": [
@@ -40,6 +39,7 @@
         "submissions/Sh7ne/jingzhang-index/drawings/a0-boards.pdf",
         "submissions/Sh7ne/jingzhang-index/drawings/a3-booklet.en.pdf",
         "submissions/Sh7ne/jingzhang-index/drawings/a3-booklet.pdf",
+        "submissions/Sh7ne/jingzhang-index/drawings/field-audit.pdf",
         "submissions/Sh7ne/jingzhang-index/geometry/buildings.geojson",
         "submissions/Sh7ne/jingzhang-index/geometry/constraints.geojson",
         "submissions/Sh7ne/jingzhang-index/geometry/green_space.geojson",
@@ -70,7 +70,7 @@
       "ai_package_stages": {
         "submissions/Sh7ne/jingzhang-index": "formal"
       },
-      "total_bytes": 6132063,
+      "total_bytes": 6606413,
       "maintainer_bypass": false
     },
     "stderr": ""
@@ -119,7 +119,7 @@
         "public_space_ratio": 0.0
       }
     },
-    "stderr": ""
+    "stderr": "/Users/sh7ne/Projects/CodexTasks/LocalTasks/jingzhang-urban-design-v3/scripts/spatial_review.py:175: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.\n  return transform(transformer.transform, geom)"
   },
   "visual_review": {
     "returncode": 0,

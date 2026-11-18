@@ -265,6 +265,26 @@
           </div>
         </section>
 
+        <section class="trip-audit" aria-labelledby="trip-audit-title" id="trip-audit">
+          <h3 id="trip-audit-title">Independent completion from registered departures</h3>
+          <p>Enter totals for one matched group of walks at a time. Tally registered departures independently, then reconcile the final outcome of each departure. A participant who reaches the destination using their usual mobility aid counts as completing independently. <a href="../drawings/field-audit.pdf">Open bilingual field sheet</a></p>
+          <table>
+            <thead><tr><th scope="col">Journey outcome</th><th scope="col" id="trip-baseline">Baseline</th><th scope="col" id="trip-pilot">Pilot</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" id="trip-field-0">Registered departures</th><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-baseline trip-field-0" data-trip-phase="baseline"></td><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-pilot trip-field-0" data-trip-phase="pilot"></td></tr>
+              <tr><th scope="row" id="trip-field-1">Completed independently</th><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-baseline trip-field-1" data-trip-phase="baseline"></td><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-pilot trip-field-1" data-trip-phase="pilot"></td></tr>
+              <tr><th scope="row" id="trip-field-2">Completed with extra help</th><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-baseline trip-field-2" data-trip-phase="baseline"></td><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-pilot trip-field-2" data-trip-phase="pilot"></td></tr>
+              <tr><th scope="row" id="trip-field-3">Turned back</th><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-baseline trip-field-3" data-trip-phase="baseline"></td><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-pilot trip-field-3" data-trip-phase="pilot"></td></tr>
+              <tr><th scope="row" id="trip-field-4">Outcome unknown at follow-up</th><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-baseline trip-field-4" data-trip-phase="baseline"></td><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-pilot trip-field-4" data-trip-phase="pilot"></td></tr>
+            </tbody>
+            <tfoot><tr><th scope="row">Independent completion (bounds with missing outcomes)</th><td id="trip-baseline-rate">Awaiting counts</td><td id="trip-pilot-rate">Awaiting counts</td></tr></tfoot>
+          </table>
+          <label class="trip-match"><input type="checkbox" id="trip-match"> Confirm matching endpoints, direction, time band, access need, weather and works conditions.</label>
+          <p class="trip-change"><strong>Pilot change from baseline</strong> <output id="trip-change" aria-live="polite">Awaiting comparable counts</output></p>
+          <p>Groups with zero departures have no rate. The bounds reflect unknown outcomes only. Assess sample size and time coverage separately.</p>
+          <details><summary>Worked example with fictional counts</summary><p>Baseline: five departures, four independent completions and one return. Pilot: five departures, three independent completions, one assisted completion and one unknown outcome. The baseline rate is 80%; the pilot rate is 60% to 80%. The change ranges from −20 to 0 percentage points.</p></details>
+        </section>
+
         <a class="audit-link" href="assets/urban_patch_001.json">Open the full machine-readable evidence, assumptions and field protocol →</a>
       </div>
     </section>

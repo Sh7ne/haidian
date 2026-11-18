@@ -51,6 +51,12 @@ code {
   padding: 0.1em 0.35em;
   border-radius: 4px;
 }
+:not(pre) > code {
+  display: inline-block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
 .summary { color: var(--muted); font-size: 17px; }
 .translation-link a { color: var(--accent); font-weight: 700; }
 .proposal-table { margin: 20px 0 26px; overflow-x: auto; }
@@ -158,6 +164,11 @@ code {
 <p>三个原型有明确空间差异：<strong>A 运行先行</strong>比较人工协助、固定导视、信号时段和可撤设施；<strong>B 地面缝合</strong>在专项条件允许时研究连续坡道、过街、界面开放与遮荫休息节点；<strong>C 结构预留</strong>只保留跨越或下穿的远期比较席位，在轨道、安全、权属和工程资料缺失时退出当前清单。其位置图是关系剖面，不是站口、道路或产权边界的测绘图。</p>
 <p>模型只使用公开的方向性先验比较“完整无障碍、公共价值、可逆与可停、全周期可负担”四项目标，滑杆改变的是公开权重，不会掩盖硬门槛。当前专业确认的工作范围、连续无障碍走查、站口与施工状态、分群等待与冲突基线、权属轨道与管线条件、全周期费用与维护责任六项证据均未齐，因此不论哪一方案暂时区间较高，状态都必须保持 <strong>NO DECISION / 不得决策</strong>。AI 的首个有效输出不是推荐桥或推荐广场，而是一张下一步证据采集清单。</p>
 <p>绩效合约把文字原则转为可执行 gate：记录典型使用者完整无障碍行程、过街等待与冲突暴露、无障碍与人工服务可用率、维护工时与全周期费用；每项都写明单位、受影响人群、采样方法、改善方向、伤害阈值和责任主体。任一使用者路径恶化、严重冲突增加、非数字服务失效、维护无资金承接或责任主体未签署，试点即停止或回退。</p>
+<h3>大钟寺双向走查：谁在半路折返</h3>
+<p>从公园入口访问到达者，能知道他们走了多久，却看不到谁在过街前折返。若路缘高差恰好挡住了行程最慢的一组人，到达者的平均用时甚至会缩短。大钟寺试点因此从出发端登记。站务、公园管理人员和使用者先共同选定一对开放出入口，在同一对端点分别走进园和返站两个方向。一张表只记录一个方向、一类通行需求和一个观察时段。具体站口、过街点及沿线停车或装卸情况待踏勘确定。</p>
+<p>每次自愿登记的出发对应一个结果：自主完成、借助额外现场协助完成、折返、失访。使用日常辅具仍可计作自主完成。观察员另记出发总数，与四类结果之和核对。折返者记录至首个阻点的位置代号和折返用时，完成者记录全程用时。基线与试点须核对端点、方向、需求、时段、天气及施工状态。调查限于实际出发者；从未尝试这条路的居民可另行访谈，其意见单列。</p>
+<p>自主完成率的下界为“已知自主完成数 ÷ 总出发数”，上界将失访者也计入分子。用一个虚构算例检验：基线 5 次出发，4 次自主完成、1 次折返；试点 5 次出发，3 次自主完成、1 次额外协助、1 次失访。两期分别为 80% 和 60% 至 80%，试点相对基线变化为 −20 至 0 个百分点。这个区间只反映失访带来的不确定性。在此例中，即使到达者走得更快，也应暂缓扩大试点。</p>
+<p>走查结果直接影响选案。若折返集中在换向处，现场先测试可撤导向标识（A）；若正确辨向后仍在同一路缘折返，就量测高差、净宽和坡道两端的平台，评估地面衔接（B）。若与临时停车、装卸重叠，则按时段复核占用、接送需求及替代位置，再讨论路缘用途。试点若将困难转移到返站方向，须与受影响使用者复走该段。双语现场表见 <code>drawings/field-audit.pdf</code>，分组复算见离线实验台。<sup class="evidence evidence-data" data-evidence-kind="data" data-evidence-value="visual/assets/urban_patch_001.json#UP-001" title="空间数据：visual/assets/urban_patch_001.json#UP-001">空间数据</sup></p>
 <h2>重点区域详细设计</h2>
 <p>精确重点区边界尚缺，本节给出的是任务型详细设计，不能解释为地块方案。<sup class="evidence evidence-data" data-evidence-kind="data" data-evidence-value="geometry/key_areas.geojson#PROV-KEY-002" title="空间数据：geometry/key_areas.geojson#PROV-KEY-002">空间数据</sup> <sup class="evidence evidence-depth" data-evidence-kind="depth" data-evidence-value="three_key_area_detailed_design" title="深度：three_key_area_detailed_design">深度</sup></p>
 <div class="proposal-table"><table><thead><tr><th>重点区</th><th>主要矛盾与定位</th><th>空间动作</th><th>首轮版本与停止条件</th></tr></thead><tbody><tr><td>众智园 AI 自主创新加速区</td><td>研发基础设施需要与城市公共利益建立可见接口</td><td>将研发、中试、标准、安全评估和共享服务组织为“预约、半开放、公共”三类界面的受控开放梯度；园区边界优先研究预约开放、服务前台和连续步行，而非景观化围挡</td><td>建立研发公共接口样本；若安全、知识产权或运维责任不能成立，不扩大开放 <sup class="evidence evidence-data" data-evidence-kind="data" data-evidence-value="geometry/key_areas.geojson#PROV-KEY-001" title="空间数据：geometry/key_areas.geojson#PROV-KEY-001">空间数据</sup></td></tr><tr><td>北京 AI 原点社区</td><td>高校、科研、社区和全线开放公园相邻，但技术转译与日常生活可能脱节</td><td>以约 9 km 建成公共基线组织跨季复测，一期北段 12 个主题花园作为可追溯样本；存量首层优先于新地标</td><td>测试“公园运行版本”；若数据并非必要、体验不公平或维护负担上升，回到非数字流程 <sup class="evidence evidence-data" data-evidence-kind="data" data-evidence-value="geometry/public_space.geojson#PUBLIC-PILOT-02" title="空间数据：geometry/public_space.geojson#PUBLIC-PILOT-02">空间数据</sup></td></tr><tr><td>大钟寺 AI 产业聚集区</td><td>站点、商业、企业服务和社区使用需要共同判断公共收益</td><td>先以 Urban Patch 001 比较运行先行、地面缝合和结构预留；企业展示不得侵占基本通行和免费停留</td><td>六项证据门槛未齐保持不决策；人流冲突、排挤或商业数据混入公共决定即暂停 <sup class="evidence evidence-data" data-evidence-kind="data" data-evidence-value="visual/assets/urban_patch_001.json#UP-001" title="空间数据：visual/assets/urban_patch_001.json#UP-001">空间数据</sup></td></tr></tbody></table></div>

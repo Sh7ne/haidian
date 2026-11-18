@@ -363,6 +363,26 @@
       }
     }
   ],
+  "departure_audit": {
+    "id": "UP-001-DEPARTURES",
+    "observations": null,
+    "source": "https://github.com/open-city-ai/haidian/pull/3528#issuecomment-6611634605",
+    "field_sheet": "../../drawings/field-audit.pdf",
+    "stratify_by": ["origin_destination", "direction", "time_band", "access_need", "weather_and_works_state"],
+    "count_fields": ["registered_departures", "independent", "extra_assistance", "turned_back", "lost_to_follow_up"],
+    "unit": "registered_trip_start",
+    "reconciliation": "independent + extra_assistance + turned_back + lost_to_follow_up == registered_departures",
+    "independent_rate_bounds": ["independent / registered_departures", "(independent + lost_to_follow_up) / registered_departures"],
+    "pilot_change_percentage_point_bounds": ["100 * (pilot_lower - baseline_upper)", "100 * (pilot_upper - baseline_lower)"],
+    "interpretation_zh": "日常辅具使用者可自主完成。零次出发或计数缺失、无效时，自主完成率未定义。仅比较条件相符的组别。区间反映失访造成的识别界限，不包含抽样误差。",
+    "interpretation_en": "Using a usual mobility aid is compatible with independent completion. Zero departures, missing counts and invalid counts yield no rate. Compare only matching groups. The bounds reflect uncertainty from missing outcomes and exclude sampling error.",
+    "worked_example": {
+      "kind": "fictional_arithmetic_check",
+      "baseline": [5, 4, 0, 1, 0],
+      "pilot": [5, 3, 1, 0, 1],
+      "expected_change_percentage_points": [-20, 0]
+    }
+  },
   "performance_contract": [
     {
       "id": "KPI-01",

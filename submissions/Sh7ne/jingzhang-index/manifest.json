@@ -26,7 +26,7 @@
       "role": "narrative",
       "required": true,
       "language": "zh",
-      "sha256": "d4662075c73ae56130b1b32fede46e37f7bd604cbb1365ba19f614cb60583a8a"
+      "sha256": "af6a54d61d4ded04a2a2bc0633459b7e01a18cc3c90d693cf510177e429d119f"
     },
     {
       "path": "agent.json",
@@ -44,7 +44,7 @@
       "path": "assumptions.json",
       "role": "assumptions",
       "required": true,
-      "sha256": "d990a540ef747b8c6f728d5a582254f4df1e2e0b5981ac9d7f61872ce368b2c2"
+      "sha256": "1a54a303d780e9c0a26c26b964e13aef6479d668853d93bb9f599b14516b3c72"
     },
     {
       "path": "sources.json",
@@ -56,7 +56,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "2a221a853dafb8490594f7c1186a755def3f01a014556f4b14d78e66c4fab2fd"
+      "sha256": "32f268f45adebd86c95c42a4e268e7392290a1695f9806e93d32babb767c3b36"
     },
     {
       "path": "compliance_matrix.json",
@@ -81,7 +81,7 @@
       "role": "rendered_proposal_html",
       "required": true,
       "language": "zh",
-      "sha256": "3154acbe45e803988f0be82ac89eb01a78a582b0d06d4a62f00833eac84bebb1"
+      "sha256": "bbae6960c66f2cc917defafe01e9f7c215ade0282dce9d125c5bf507ea0c63e1"
     },
     {
       "path": "report/narrative.md",
@@ -93,7 +93,7 @@
       "path": "report/copyright_statement.md",
       "role": "copyright_statement",
       "required": true,
-      "sha256": "6b75bfb7284b5602502b18acd00e2cacb0b6535270ade90dfad1bd629965da30"
+      "sha256": "f8953ba756c75f1306bdac8796ee531bce92f9b307ab0bb0219dc4e2b9f8601f"
     },
     {
       "path": "drawings/a3-booklet.pdf",
@@ -114,7 +114,7 @@
       "role": "visualization",
       "required": true,
       "language": "zh",
-      "sha256": "07f5bb313f2fa210231dbefd0888fe972502c5123e3c752c55a97b92b5f0d7b7"
+      "sha256": "8272d382b247d790bfdfe995e5d9acf5104263a7a6d601d3d5c07fab72f3a526"
     },
     {
       "path": "assets/figures/key-areas.png",
@@ -211,7 +211,7 @@
       "required": true,
       "language": "en",
       "translation_of": "proposal.md",
-      "sha256": "ebde8a8a377f62aa35a92c49495e48ab65091e72b13f4fa7a54880ca233f76f9"
+      "sha256": "7a9957bca4a0350720ce8fb9f3feb01d5afab774c269625548db179514a84295"
     },
     {
       "path": "report/proposal.en.html",
@@ -219,7 +219,7 @@
       "required": true,
       "language": "en",
       "translation_of": "report/proposal.html",
-      "sha256": "6f9b8f5109fe8b0504fc473c2ba555eb77623dce869feb08b24360f1a1427b7a"
+      "sha256": "122a94e3aeec3b6f406f34c784ccf00e76fd5b662198be1ec39d0eb320bc433f"
     },
     {
       "path": "drawings/a3-booklet.en.pdf",
@@ -243,7 +243,7 @@
       "required": true,
       "language": "en",
       "translation_of": "visual/index.html",
-      "sha256": "fa40da87d57fbc6f0bd6bc954574b7da7dfb17a7b75b08c2443bda383313b520"
+      "sha256": "25a349aafbc921c8764bda39d1e844b53600799d180ad10a611d69c3a2670106"
     },
     {
       "path": "assets/figures/key-areas.en.png",
@@ -286,10 +286,16 @@
       "sha256": "dd2e1265baa94e138c7db97a48c3454ae9e0ab9f447ad194a74aeda34b22353c"
     },
     {
+      "path": "drawings/field-audit.pdf",
+      "role": "drawing",
+      "required": false,
+      "sha256": "940a350d5e754ef9b8bdb4daa87e3892b890fc4c12cbb48eb25ea0e638d66e3f"
+    },
+    {
       "path": "changelog.md",
       "role": "changelog",
       "required": false,
-      "sha256": "9171d8f6393fda24b588576af67a09cae07b7f235f0cbc0dbf3d14fae0057c9a"
+      "sha256": "6f1d2ce58f86ba14240e0f58071e7718fd26417408493279d3e8303a206ec7c9"
     },
     {
       "path": "risk.json",
@@ -301,13 +307,13 @@
       "path": "visual/assets/urban-patch.css",
       "role": "asset",
       "required": false,
-      "sha256": "1fd5d2b278620ebb5ba78b19488b75b16a2d3fd4bbf20dae46f54a8c3571d3ba"
+      "sha256": "b1acdf796ff133cf7a753e78d922d90f95c6286c51f310991c2fd210c2f1e330"
     },
     {
       "path": "visual/assets/urban-patch.js",
       "role": "asset",
       "required": false,
-      "sha256": "b8f103a64993181433d49e0091dba5eef6e128438d13d901f697a74b31b9223d"
+      "sha256": "6b4ccbcb7cd7dfc20f3f4fc4aa47c9a351b78456a4298d81bd78868a94eaed32"
     },
     {
       "path": "assets/media/urban-patch-cover.jpg",
@@ -319,13 +325,13 @@
       "path": "visual/assets/urban_patch_001.json",
       "role": "evidence_data",
       "required": false,
-      "sha256": "180937821da622e5b8c11d56c2946a3663629913851336bddcb3ad117af80f2f"
+      "sha256": "e37cdde795a3e7204f495b7096ce89932318f1ec7245d568fc184910fd07af63"
     }
   ],
   "validation_claim": {
     "self_checked": true,
     "known_blockers": [],
-    "data_confidence": "mixed",
+    "data_confidence": "mixed_provisional_and_conceptual",
     "readiness_contract": "persisted-self-check-v1"
   },
   "cover_image": "assets/media/urban-patch-cover.jpg"

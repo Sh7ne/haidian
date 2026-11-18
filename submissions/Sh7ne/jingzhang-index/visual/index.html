@@ -265,6 +265,26 @@
           </div>
         </section>
 
+        <section class="trip-audit" aria-labelledby="trip-audit-title" id="trip-audit">
+          <h3 id="trip-audit-title">从出发端核算自主完成率</h3>
+          <p>每次只填一组同条件走查的合计数。先独立清点已登记出发数，再核对每次出发的最终结果。使用日常辅具、自行到达目的地，计入自主完成。 <a href="../drawings/field-audit.pdf">打开双语现场记录表</a></p>
+          <table>
+            <thead><tr><th scope="col">走查结果</th><th scope="col" id="trip-baseline">基线</th><th scope="col" id="trip-pilot">试点</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" id="trip-field-0">已登记出发</th><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-baseline trip-field-0" data-trip-phase="baseline"></td><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-pilot trip-field-0" data-trip-phase="pilot"></td></tr>
+              <tr><th scope="row" id="trip-field-1">自主完成</th><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-baseline trip-field-1" data-trip-phase="baseline"></td><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-pilot trip-field-1" data-trip-phase="pilot"></td></tr>
+              <tr><th scope="row" id="trip-field-2">额外协助后完成</th><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-baseline trip-field-2" data-trip-phase="baseline"></td><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-pilot trip-field-2" data-trip-phase="pilot"></td></tr>
+              <tr><th scope="row" id="trip-field-3">中途折返</th><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-baseline trip-field-3" data-trip-phase="baseline"></td><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-pilot trip-field-3" data-trip-phase="pilot"></td></tr>
+              <tr><th scope="row" id="trip-field-4">失访，结果未知</th><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-baseline trip-field-4" data-trip-phase="baseline"></td><td><input type="text" inputmode="numeric" autocomplete="off" aria-labelledby="trip-pilot trip-field-4" data-trip-phase="pilot"></td></tr>
+            </tbody>
+            <tfoot><tr><th scope="row">自主完成率（含失访界限）</th><td id="trip-baseline-rate">等待登记数</td><td id="trip-pilot-rate">等待登记数</td></tr></tfoot>
+          </table>
+          <label class="trip-match"><input type="checkbox" id="trip-match"> 确认起讫点、方向、时段、通行需求及天气与施工条件可比。</label>
+          <p class="trip-change"><strong>试点相对基线的变化</strong> <output id="trip-change" aria-live="polite">等待可比走查结果</output></p>
+          <p>零次出发的组保留空缺。区间只反映失访带来的不确定性，样本量和时段代表性另行复核。</p>
+          <details><summary>虚构验算例</summary><p>基线 5 次出发，4 次自主完成、1 次折返。试点 5 次出发，3 次自主完成、1 次经额外协助完成、1 次失访。两期自主完成率分别为 80% 和 60% 至 80%，变化为 −20 至 0 个百分点。</p></details>
+        </section>
+
         <a class="audit-link" href="assets/urban_patch_001.json">查看完整机器可读证据、假设与现场协议 →</a>
       </div>
     </section>
